@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | G S Deepesh| **Reg. No.:** | 26018103|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 04/12/2026| **Batch / Section:** | 20ODJ153|
 
 ---
 
@@ -57,13 +57,15 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ### A. Positive displacement of core
 
-*[ Paste the Virtual Lab screenshot – positive displacement ]*
+<img width="1237" height="741" alt="image" src="https://github.com/user-attachments/assets/d819d52c-e5d3-4c0f-afdb-b7d0e7bdc758" />
+
 
 **Figure 2:** Virtual Lab – positive displacement of core
 
 ### B. Negative displacement of core
 
-*[ Paste the Virtual Lab screenshot – negative displacement ]*
+<img width="1252" height="727" alt="image" src="https://github.com/user-attachments/assets/6241d377-4cea-4f22-bcdc-2c2db17ecfd9" />
+
 
 **Figure 3:** Virtual Lab – negative displacement of core
 
