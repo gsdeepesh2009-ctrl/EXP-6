@@ -1,8 +1,8 @@
 # EXPERIMENT NO. 6 – CHARACTERISTICS OF LVDT
 
-| **Name:** | | **Reg. No.:** | |
+| **Name:** | G S Deepesh| **Reg. No.:** | 26018103|
 |---|---|---|---|
-| **Date:** | | **Batch / Section:** | |
+| **Date:** | 04/12/2026| **Batch / Section:** | 26ODJ153|
 
 ---
 
